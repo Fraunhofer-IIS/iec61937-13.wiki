@@ -14,6 +14,7 @@ IEC 61937-1 and -2 define the basic approach:
 Figure 1 illustrates these principles of operation of IEC 61937.
 
 ![IEC61937_principle_of_operation](IEC61937_principle_of_operation.png)
+
 Figure 1: IEC 61937 Principle of Operation
 
 Note that an IEC 61937 transmitting device usually does not perform the encoding of the PCM audio samples into encoded audio frames. Instead, it usually receives already encoded audio frames. For example a set top box may receive an encoded audio bitstream via a satellite link and transmit it through IEC 61937 to a TV set. Or a BluRay player may read an encoded audio bitstream from the BluRay disc and transmit it through IEC 61937 to an AVR.
