@@ -7,7 +7,7 @@ The example program:
 - stores the decoded MPEG-H Audio frames into a MP4 file (using the **[mmtisobmff](https://github.com/Fraunhofer-IIS/mmtisobmff)** project).
 
 <!-- ![iec61937-13_decoder](iec61937-13_decoder.png) -->
-<img src="iec61937-13_decoder.png" width="70%" />
+<img src="Demos/iec61937-13_decoder.png" width="70%" />
 
 
 # How to build
