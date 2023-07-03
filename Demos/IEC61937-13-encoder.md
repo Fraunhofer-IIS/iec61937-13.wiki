@@ -8,7 +8,7 @@ The example program:
 - stores the encoded IEC data bursts into a file (IEC raw format).
 
 <!-- ![iec61937-13_encoder](iec61937-13_encoder.png) -->
-<img src="iec61937-13_encoder.png" width="70%" />
+<img src="Demos/iec61937-13_encoder.png" width="70%" />
 
 # How to build
 
