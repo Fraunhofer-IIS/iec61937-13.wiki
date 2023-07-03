@@ -5,7 +5,6 @@ The build generally requires [CMake][] (at least version 3.16) and a suitable to
 
 Independent of the build target, you can configure the build with the following CMake variables:
 - `iec61937-13_BUILD_BINARIES`: a Boolean variable that controls if the executables in the _demo_ folder are built. The default value is `OFF`.
-- `iec61937-13_BUILD_TEST`: a Boolean variable that controls if the unit tests and integration tests in the _test_ folder are built. The default value is `OFF`.
 - `iec61937-13_BUILD_DOC`: a Boolean variable that controls if the Doxygen documentatio in the _doc_ folder is built. The documentation is generated from the comments in the source files and requires [Doxygen][] to be installed. The default value is `OFF`.
 - `CMAKE_BUILD_TYPE`: a [standard CMake variable][CMAKE_BUILD_TYPE] controlling optimization level and debug symbols. It is recommended to always set this to `Release`, unless you are doing development on the software.
 
