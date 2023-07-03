@@ -8,7 +8,7 @@ The example program:
 - stores the encoded IEC data bursts into a file (IEC raw format).
 
 <!-- ![iec61937-13_encoder](iec61937-13_encoder.png) -->
-<img src="Demos/iec61937-13_encoder.png" width="70%" />
+<img src="iec61937-13_encoder.png" width="70%" />
 
 # How to build
 
@@ -58,8 +58,8 @@ Example above:
 - writes the encoded IEC data bursts to _out.raw_ file.
 
 You can verify the created IEC data bursts file:
-- using the [IEC61937-13 decoder](/IEC61937-13-decoder)
-- using the [Linux OS HDMI playback instructions](/IEC61937-13-HDMI-playback-on-Linux-OS)
+- using the [IEC61937-13 decoder](IEC61937-13-decoder)
+- using the [Linux OS HDMI playback instructions](IEC61937-13-HDMI-playback-on-Linux-OS)
  
 
 # Remarks
