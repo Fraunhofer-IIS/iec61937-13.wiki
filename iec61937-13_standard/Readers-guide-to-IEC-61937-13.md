@@ -13,7 +13,7 @@ IEC 61937-1 and -2 define the basic approach:
 
 Figure 1 illustrates these principles of operation of IEC 61937.
 
-![IEC61937_principle_of_operation](IEC61937_principle_of_operation.png)
+![IEC61937_principle_of_operation](iec61937-13_standard/IEC61937_principle_of_operation.png)
 Figure 1: IEC 61937 Principle of Operation
 
 Note that an IEC 61937 transmitting device usually does not perform the encoding of the PCM audio samples into encoded audio frames. Instead, it usually receives already encoded audio frames. For example a set top box may receive an encoded audio bitstream via a satellite link and transmit it through IEC 61937 to a TV set. Or a BluRay player may read an encoded audio bitstream from the BluRay disc and transmit it through IEC 61937 to an AVR.
@@ -40,10 +40,10 @@ This flexibility requires additional bookkeeping information. It is provided as 
 
 This mechanism is illustrated in the following Figure 2 and Figure 3.
 
-![MPEG-H_3D_Audio_data-burst_structure](MPEG-H_3D_Audio_data-burst_structure.png)
+![MPEG-H_3D_Audio_data-burst_structure](iec61937-13_standard/MPEG-H_3D_Audio_data-burst_structure.png)
 Figure 2: MPEG-H 3D Audio data-burst structure
 
-![MPEG-H_3D_Audio_burst_payload](MPEG-H_3D_Audio_burst_payload.png)
+![MPEG-H_3D_Audio_burst_payload](iec61937-13_standard/MPEG-H_3D_Audio_burst_payload.png)
 Figure 3: MPEG-H 3D Audio burst payload
 
 Further examples are given in [IEC 61937-13 specification](https://webstore.iec.ch/publication/29325) section 5.3.3.
