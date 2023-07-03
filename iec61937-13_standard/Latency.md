@@ -18,7 +18,7 @@ For latency it is obviously best to use one of the short repetition periods (eit
 
 MPEG-H uses a bit reservoir mechanism to allow peak bit rates that are higher than the average bit rate. This way a higher number of bits can be assigned to portions of the audio signal that are more complex to code than other portions. MPEG-H 3D Audio data frames may get so big that some do not fit into a single IEC 61937 data burst, even if the average bit rate is lower than the maximum bit rate of the IEC 61937 link. Therefore MPEG-H 3D Audio data frames may be partitioned (spill over) to more than one IEC 61937 data burst, if they don't fit into the current data burst. Figure 7 illustrates an MPEG-H 3D Audio data frame that extends over two IEC 61937 data bursts.
 
-![MPEG-H_3D_Audio_burst_payload_for_overlapping_data_frame](MPEG-H_3D_Audio_burst_payload_for_overlapping_data_frame.png)
+![MPEG-H_3D_Audio_burst_payload_for_overlapping_data_frame](iec61937-13_standard/MPEG-H_3D_Audio_burst_payload_for_overlapping_data_frame.png)
 Figure 7: MPEG-H 3D Audio burst payload for overlapping data frame
 
 The size of the bit reservoir is 6144 bits times the number of used audio channels minus the average size of an MPEG-H data frame. For the MPEG-H 3D Audio low complexity (LC) profile level 3, the maximum number of channels is 32, the maximum size of the bit reservoir is therefore 32 * 6144 = 196608 bits minus the average size of an MPEG-H 3D Audio data frame. The largest data frame size is 32 * 6144 = 196608 bits.
