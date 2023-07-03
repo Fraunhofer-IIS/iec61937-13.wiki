@@ -71,7 +71,7 @@ If grouping information for MHAS packets to MPEG-H 3D Audio Data Frame is not pr
 ## Timing Information
 As not all MPEG-H 3D Audio data frames represent a fixed constant number of decoded PCM audio samples, additional timing information is provided by the PCM offset field in the burst payload header for each MPEG-H 3D Audio data frame. The PCM offset field specifies the temporal offset of the first decoded PCM sample of the MPEG-H 3D Audio data frame in PCM samples with respect to reference point R. The reference point R is the first bit of Pa of the IEC 61937 sync header.
 
-More detailed information is provided in chapter ['Timestamp handling'](/Timestamp-handling).
+More detailed information is provided in chapter ['Timestamp handling'](Timestamp-handling).
 
 ## MPEG-H 3D audio data frame length
 IEC 61937-13 defines 6 different values of MPEG-H 3D Audio data frame length (1024, 2048, 4096, 768, 1536 and 3072) that can be used for the burst repetition period. These 6 values are the most common audio frame sizes of MPEG-H 3D Audio, if neither internal resampling nor truncation occurs. However, due to the flexibility enabled by the burst payload header, any of these burst repetition periods can be used to transport any MPEG-H 3D Audio Stream. It is therefore recommended that only the most common frame size for MPEG-H, 1024 samples, is used for transporting MHAS via IEC 61937-13. Nevertheless, an IEC 61937-13 receiver needs to be capable to work with any of the 6 valid burst repetition periods.
