@@ -8,11 +8,11 @@ The iec61937-13 project is a C-based implementation of the [IEC 61937-13:2018 st
 
 The following pages illustrate the use of [IEC 61937-13 specification](https://webstore.iec.ch/publication/29325) for the transport of an MPEG-H 3D Audio Stream between devices connected by an interface conforming to IEC 60958, in particular SPDIF, HDMI, and HDMI ARC. It explains the concepts used in IEC 61937-13 including delay calculation related to IEC 61937-13 and some aspects of using IEC 61397 for HDMI and HDMI ARC.
 
-- [Readers guide to IEC61937-13](/Readers-guide-to-IEC-61937-13)
-- [Timestamp handling](/Timestamp-handling)
-- [Latency](/Latency)
-- [HDMI forward connection](/HDMI-forward-connection)
-- [HDMI ARC and SPDIF](/HDMI-ARC-and-SPDIF)
+- [Readers guide to IEC61937-13](Readers-guide-to-IEC-61937-13)
+- [Timestamp handling](Timestamp-handling)
+- [Latency](Latency)
+- [HDMI forward connection](HDMI-forward-connection)
+- [HDMI ARC and SPDIF](HDMI-ARC-and-SPDIF)
 
 # Supported architectures
 **iec61937-13** is built and tested using the following architectures and toolchains:
