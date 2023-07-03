@@ -1,6 +1,6 @@
 
 
-As mentioned in section ['MPEG-H 3D Audio Special Features'](/Readers-guide-to-IEC-61937-13#mpeg-h-3d-audio-special-features) MPEG-H 3D Audio provides unique features that are not found in other audio coding schemes. One of these unique features is that an encoded audio data frame may not represent a constant number of PCM audio samples.
+As mentioned in section ['MPEG-H 3D Audio Special Features'](Readers-guide-to-IEC-61937-13#mpeg-h-3d-audio-special-features) MPEG-H 3D Audio provides unique features that are not found in other audio coding schemes. One of these unique features is that an encoded audio data frame may not represent a constant number of PCM audio samples.
 
 ## Truncated MPEG-H 3D Audio data frames
 
@@ -47,4 +47,4 @@ The PCM offset of audio frame 4 is 0 so the playout of the decoded PCM samples o
 
 Note that the length of a non-truncated audio frame and the burst repetition period need not to be identical. In this case the PCM offset values will be different for subsequent audio frames.
 
-Note also that the reference points R’ in the PCM output will be delayed in comparison to the reference points R of the IEC 61937-13 stream, because an audio device needs time to fully receive and decode the MPEG-H 3D Audio data frames (see section ['Latency'](/Latency) for more details on latency).
+Note also that the reference points R’ in the PCM output will be delayed in comparison to the reference points R of the IEC 61937-13 stream, because an audio device needs time to fully receive and decode the MPEG-H 3D Audio data frames (see section ['Latency'](Latency) for more details on latency).
