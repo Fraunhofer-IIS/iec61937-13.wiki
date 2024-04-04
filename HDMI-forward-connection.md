@@ -1,14 +1,13 @@
 
-
 The High-Definition Multimedia Interface (HDMI) is the dominant interface for audiovisual CE devices such as TV sets, AV receivers, set-top boxes or Blu-ray / DVD players.
 
 HDMI is a unidirectional connection from a source device, like a set-top box, to a sink device, like a TV set. HDMI supports digital video and audio as well as means to negotiate on device capabilities, e.g. supported video resolutions and audio codecs.
 
 HDMI defines a return channel for audio (ARC) from sink to source, e.g. from a TV set to an AV receiver, but support for ARC is optional.
 
-The versions 1.4b and 2.0b of HDMI are currently (summer 2017) in force. HDMI Specification version 2.0b incorporates HDMI Specification 1.4b by reference and defines additional and improved functionality. Furthermore, HDMI Specification version 2.1 is being developed and scheduled to be published at the end of 2017.
+The versions 1.4b and 2.1a of HDMI are currently (summer 2022) in force. HDMI Specification version 2.1a incorporates HDMI Specification 1.4b by reference and defines additional and improved functionality.
 
-Audio functionality is specified in section 7 of HDMI 1.4b and in section 9 of HDMI 2.0b. Audio and video data are transmitted in a multiplexed way from the source device to the sink device. The audio data is formatted according to IEC 60958/61937. Therefore uncompressed PCM audio as well as compressed audio bitstreams can be transmitted. For MPEG-H, formatting according to IEC 61937-13 applies.
+Audio functionality is specified in section 7 of HDMI 1.4b and in section 9 of HDMI 2.1a. Audio and video data are transmitted in a multiplexed way from the source device to the sink device. The audio data is formatted according to IEC 60958/61937. Therefore, uncompressed PCM audio as well as compressed audio bitstreams can be transmitted. For MPEG-H, formatting according to IEC 61937-13 applies.
 
 The sink device (e.g. TV set) signals to the source device (e.g. set-top box) it’s video and audio capabilities via EDID messages (see below). The source device selects an option from the capabilities of the sink device and signals the used format to the sink device via HDMI InfoFrames. For audio, the source device signals the format via Audio InfoFrames, IEC 60958 channel status bits and IEC 61937 Burst info and/or stream data.
 
@@ -40,9 +39,9 @@ All of these modes need to be supported by an MPEG-H capable sink device with HD
 
 ## EDID and CTA-861
 
-EDID enables plug-and-play capabilities. EDID data is transmitted over the display data channel (DDC) of an HDMI interface from sink to source. EDID is also used in other display interfaces like DVI and DisplayPort. This data, which is stored in the sink, describes the audio and video formats that the sink device (e.g. AVR) is capable of receiving and rendering.
+EDID enables plug-and-play capabilities. EDID data is transmitted over the display data channel (DDC) of an HDMI interface from sink to source. It is also used in other display interfaces like DVI and DisplayPort. TThe EDID data is stored in the sink and describes the audio and video formats that the sink device (e.g. AVR) is capable of receiving and rendering.
 
-Audio formats are described with short audio descriptors as defined in CTA-861. For MPEG-H the Short Audio Descriptor is constructed as follows:
+Audio formats are described with Short Audio Descriptors (SAD) as defined in CTA-861. For MPEG-H the Short Audio Descriptor is constructed as follows:
 
 Table 5 - Short Audio Descriptor for MPEG-H
 
@@ -83,12 +82,12 @@ Table 5 - Short Audio Descriptor for MPEG-H
     <td>2</td>
     <td colspan="5">Audio Coding Extension Type Code=0x0B</td>
     <td>F32=0</td>
-    <td>F31=0</td>
-    <td>F30=1</td>
+    <td>BP</td>
+    <td>LCP</td>
   </tr>
 </table>
 
-The Bits ‘F17, F27, F32, F31, F30’ are flags to signal Audio Format Code dependent values. Currently only bit F30 is defined to signal the Low Complexity Profile when set to 1, all other bits are reserved and shall be set to 0.
+The Bits ‘F17, F27, F32, F31, F30’ are flags to signal Audio Format Code dependent values. Bit F30 is defined to signal the Low Complexity Profile when set to 1, bit F31 is defined to signal the Baseline Profile, all other bits are reserved and shall be set to 0.
 
 Bits ‘F12, F11, F10’ are used to signal the MPEG-H 3DA Level according to the following table:
 

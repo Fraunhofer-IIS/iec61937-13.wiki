@@ -1,18 +1,17 @@
 
-
 # Introduction
 
-The iec61937-13 project is a C-based implementation of the [IEC 61937-13:2018 standard](https://webstore.iec.ch/publication/29325) and covers the encapsulation of an MPEG-H bitstream in IEC data bursts.
+The iec61937-13 project is a C-based implementation of the [IEC 61937-13:2018 standard][iec61937-13] and covers the encapsulation of an MPEG-H bitstream in IEC data bursts.
 
-![iec61937-13_overview2](iec61937-13_overview2.png)
+![iec61937-13_overview2](img_iec61937-13_overview2.png)
 
-The following pages illustrate the use of [IEC 61937-13 specification](https://webstore.iec.ch/publication/29325) for the transport of an MPEG-H 3D Audio Stream between devices connected by an interface conforming to IEC 60958, in particular SPDIF, HDMI, and HDMI ARC. It explains the concepts used in IEC 61937-13 including delay calculation related to IEC 61937-13 and some aspects of using IEC 61397 for HDMI and HDMI ARC.
+The following pages illustrate the use of [IEC 61937-13 specification][iec61937-13] for the transport of an MPEG-H 3D Audio Stream between devices connected by an interface conforming to IEC 60958, in particular SPDIF, HDMI, and HDMI ARC. It explains the concepts used in IEC 61937-13 including delay calculation related to IEC 61937-13 and some aspects of using IEC 61397 for HDMI and HDMI ARC.
 
 - [Readers guide to IEC61937-13](Readers-guide-to-IEC-61937-13)
 - [Timestamp handling](Timestamp-handling)
 - [Latency](Latency)
 - [HDMI forward connection](HDMI-forward-connection)
-- [HDMI ARC and SPDIF](HDMI-ARC-and-SPDIF)
+- [HDMI (e)ARC and SPDIF](HDMI-(e)ARC-and-SPDIF)
 
 # Supported architectures
 **iec61937-13** is built and tested using the following architectures and toolchains:
@@ -93,35 +92,42 @@ The following pages illustrate the use of [IEC 61937-13 specification](https://w
   </tr>
 </table>
 
-Support for further platforms and architectures can be requested directly from [Fraunhofer IIS](https://www.iis.fraunhofer.de/en/ff/amm/broadcast-streaming/mpegh.html).
+Support for further platforms and architectures can be requested directly from [Fraunhofer IIS][mpegh-broadcast].
 
 # Build instructions
 
-See [build instructions](Build).
+See [build instructions](Build-instructions).
 
 # Command-line example programs
 
 The **iec61937-13** provides following command-line-based examples programs:
 
-- [IEC61937-13 encoder](iec61937-13-encoder)
-- [IEC61937-13 decoder](iec61937-13-decoder)
+- [IEC61937-13 encoder](iec61937-13-encoder-example)
+- [IEC61937-13 decoder](iec61937-13-decoder-example)
 
 # Contributing
 Contributions maybe done through a pull request to the upstream repository.
 
 - Create a fork based on the latest master branch
 - Apply changes to the fork
-- Add the author names to [AUTHORS.md](https://github.com/Fraunhofer-IIS/iec61937-13/blob/main/AUTHORS.md)
+- Add the author names to [AUTHORS.md][authors]
 - Create a pull request to the upstream repository. The request must contain a detailed description of its purpose
 
 # Links
-- [www.mpegh.com](https://mpegh.com)
-- [Fraunhofer IIS MPEG-H Audio](https://www.iis.fraunhofer.de/en/ff/amm/broadcast-streaming/mpegh.html)
+- [www.mpegh.com][mpegh]
+- [Fraunhofer IIS MPEG-H Audio][mpegh-broadcast]
 
 # License
 
-Please see the [LICENSE.txt](https://github.com/Fraunhofer-IIS/iec61937-13/blob/main/LICENSE.txt) file for the terms of use that apply to the software in this repository.
+Please see the [LICENSE.txt][license] file for the terms of use that apply to the software in this repository.
 
-Fraunhofer supports the development of MPEG-H products and services by offering additional software, documentation, and technical advice. In addition, it operates the MPEG-H Trademark Program to ease interoperability testing of end-products. Please visit [www.mpegh.com](https://mpegh.com) for more information.
+Fraunhofer supports the development of MPEG-H products and services by offering additional software, documentation, and technical advice. In addition, it operates the MPEG-H Trademark Program to ease interoperability testing of end-products. Please visit [www.mpegh.com][mpegh] for more information.
 
 For more information, please contact amm-info@iis.fraunhofer.de
+
+
+[mpegh]: https://mpegh.com
+[mpegh-broadcast]: https://www.iis.fraunhofer.de/en/ff/amm/broadcast-streaming/mpegh.html
+[iec61937-13]: https://webstore.iec.ch/publication/29325
+[authors]: https://github.com/Fraunhofer-IIS/iec61937-13/blob/main/AUTHORS.md
+[license]: https://github.com/Fraunhofer-IIS/iec61937-13/blob/main/LICENSE.txt

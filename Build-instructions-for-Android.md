@@ -2,12 +2,12 @@ You need to have [CMake][] and the [Android NDK][NDK] installed.
 
 1. Clone the project and make a build folder.
    ```
-   $ git clone git@github.com:Fraunhofer-IIS/iec16937-13.git
+   $ git clone git@github.com:Fraunhofer-IIS/iec61937-13.git
    $ mkdir -p build_android
    ```
 2. Configure the project using CMake.
    ```
-   $ cmake -S iec16937-13 -B build_android -DCMAKE_TOOLCHAIN_FILE=<ndk_path>/build/cmake/android.toolchain.cmake -DCMAKE_BUILD_TYPE=Release
+   $ cmake -S iec61937-13 -B build_android -DCMAKE_TOOLCHAIN_FILE=<ndk_path>/build/cmake/android.toolchain.cmake -DCMAKE_BUILD_TYPE=Release
    ```
    Use a [toolchain file](#toolchain-files) and set the path to it correctly.
 3. Build the project.
@@ -18,7 +18,6 @@ You need to have [CMake][] and the [Android NDK][NDK] installed.
      - _lib/_ subfolder with the built project libraries
      - _bin/_ subfolder with the built project binaries (e.g. example programs)
      - _doc/_ subfolder with the generated Doxygen documentation
-     
 
 ## Toolchain files
 The parameter [`CMAKE_TOOLCHAIN_FILE`][CMAKE_TOOLCHAIN_FILE] is added in step 2 of the build instructions above and should point to a file containing a toolchain description. You can find more information on that topic [here](Toolchains).

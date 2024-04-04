@@ -1,14 +1,12 @@
-
 # About
-The **[iec61937-13](https://github.com/Fraunhofer-IIS/iec61937-13)** repository provides a command-line program as an example to encode MPEG-H Audio bitstream into IEC61937-13 data burst format.
+The **[iec61937-13][]** repository provides a command-line program as an example to encode MPEG-H Audio bitstream into IEC61937-13 data burst format.
 
 The example program:
-- takes a MP4 file, containing a MPEG-H audio track, as input and extracts the MPEG-H Audio frames from MP4 file format (using the **[mmtisobmff](https://github.com/Fraunhofer-IIS/mmtisobmff)** project).
+- takes a MP4 file, containing a MPEG-H audio track, as input and extracts the MPEG-H Audio frames from MP4 file format (using the **[mmtisobmff][]** project).
 - encodes the extracted MPEG-H Audio frames to the IEC data bursts
 - stores the encoded IEC data bursts into a file (IEC raw format).
 
-<!-- ![iec61937-13_encoder](iec61937-13_encoder.png) -->
-<img src="Demos/iec61937-13_encoder.png" width="70%" />
+![img_iec61937-13_encoder.png](img_iec61937-13_encoder.png){width="70%"}
 
 # How to build
 
@@ -16,7 +14,7 @@ To build the IEC61937-13 encoder command-line example program set `iec61937-13_B
   ```
   $ cmake -S iec61937-13 -B build -DCMAKE_BUILD_TYPE=Release -Diec61937-13_BUILD_BINARIES=True
   ```
-Read [build instructions](Build) to learn how to configure and build the project.
+Read [build instructions](Build-instructions) to learn how to configure and build the project.
 
 If build process is successfully finished, the IEC61937-13 encoder command-line tool **iec61937-13_encoder** can be found:
 - in the _build/bin_ folder
@@ -41,13 +39,13 @@ If build process is successfully finished, the IEC61937-13 encoder command-line 
 
 # Testing
 
-To test MPEG-H decoding with the provided command-line program example or with your own implementation please use test material from [test content repository](https://github.com/Fraunhofer-IIS/mpegh-test-content).
+To test MPEG-H decoding with the provided command-line program example or with your own implementation please use test material from [test content repository][testcontent].
 
 Additionally you can:
-- visit [https://mpegh.com/](https://mpegh.com/) to get further test material and information about [Fraunhofer MPEG-H trademark program](https://mpegh.com/trademark/) .
-- create your own test content using the [MPEG-H Authoring Suite](https://www.iis.fraunhofer.de/en/ff/amm/dl/software/mas.html).
+- visit [the MPEG-H homepage][mpegh] to get further test material and information about [Fraunhofer MPEG-H trademark program][trademark].
+- create your own test content using the [MPEG-H Authoring Suite][mas].
 
-Example to test IEC61937-13 encoding for the file provided in [test content repository](https://github.com/Fraunhofer-IIS/mpegh-test-content):
+Example to test IEC61937-13 encoding for the file provided in [test content repository][testcontent]:
   ```
   $ build/bin/iec61937-13_encoder TRI_Fileset_17_514H_D1_D2_D3_O1_24bit2160p50.audio.mp4 out.raw 4 0
   ```
@@ -58,10 +56,18 @@ Example above:
 - writes the encoded IEC data bursts to _out.raw_ file.
 
 You can verify the created IEC data bursts file:
-- using the [IEC61937-13 decoder](IEC61937-13-decoder)
+- using the [IEC61937-13 decoder](IEC61937-13-decoder-example)
 - using the [Linux OS HDMI playback instructions](IEC61937-13-HDMI-playback-on-Linux-OS)
  
 
 # Remarks
 - Only the first MPEG-H Audio track will be processed, other MPEG-H Audio tracks will be ignored/skipped.
 - Other tracks than MPEG-H Audio track will be ignored/skipped.
+
+
+[iec61937-13]: https://github.com/Fraunhofer-IIS/iec61937-13
+[mmtisobmff]: https://github.com/Fraunhofer-IIS/mmtisobmff
+[testcontent]: https://github.com/Fraunhofer-IIS/mpegh-test-content
+[mpegh]: https://mpegh.com/
+[trademark]: https://mpegh.com/trademark/
+[mas]: https://www.iis.fraunhofer.de/en/ff/amm/dl/software/mas.html

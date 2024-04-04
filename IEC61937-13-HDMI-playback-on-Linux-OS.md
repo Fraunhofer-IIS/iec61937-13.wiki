@@ -1,6 +1,6 @@
 The scope of this page is to show how to play an IEC61937-13 data bursts file on Linux OS in HDMI passthrough mode to a connected HDMI sink device supporting the MPEG-H decoding.
 
-![iec61937-13_linux_playback](iec61937-13_linux_playback.png)
+![iec61937-13_linux_playback](img_iec61937-13_linux_playback.png)
 
 ## Requirements
 - _aplay_ command-line tool
@@ -8,7 +8,7 @@ The scope of this page is to show how to play an IEC61937-13 data bursts file on
 - Nvidia graphic card with HDMI output 
    - please note that the following instructions may also work with other graphic cards than Nvidia
 - MPEG-H capable HDMI sink devices
-   - please find the available devices supporting MPEG-H [here](https://mpegh.com/trademark/)
+   - please find the available devices supporting MPEG-H [here][trademark]
 
 ## Test PCM playback
 
@@ -49,7 +49,7 @@ If the connected HDMI sink device can produce audio output then the selected dev
 
 ## IEC61937-13 passthrough playback
 
-After we found the right audio output device, we can play an IEC61937-13 data burst file (e.g. generated with [IEC61937-13 encoder program](IEC61937-13-encoder)):
+After we found the right audio output device, we can play an IEC61937-13 data burst file (e.g. generated with [IEC61937-13 encoder program](IEC61937-13-encoder-example)):
 ```sh
 $ aplay -D hdmi:CARD=NVidia,DEV=1,AES=06 -f S16_LE -c2 -r192000 out.raw
 ```
@@ -58,3 +58,6 @@ $ aplay -D hdmi:CARD=NVidia,DEV=1,AES=06 -f S16_LE -c2 -r192000 out.raw
 > _-f S16_LE_ defines the byte order format of the _out.raw_ file. In our case it's little endian.
 
 > _-c2 -r192000_ defines the used IEC61937-13 sampling rate factor in the _out.raw_ file. In our case it's 4x. If you want to play the IEC61937-13 data bursts file generated in 16x sampling rate mode, you will need to use _-c8 -r192000_ instead.
+
+
+[trademark]: https://mpegh.com/trademark/
