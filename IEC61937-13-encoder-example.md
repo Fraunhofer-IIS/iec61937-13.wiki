@@ -6,7 +6,7 @@ The example program:
 - encodes the extracted MPEG-H Audio frames to the IEC data bursts
 - stores the encoded IEC data bursts into a file (IEC raw format).
 
-![img_iec61937-13_encoder.png](img_iec61937-13_encoder.png){width="70%"}
+<img src="img_iec61937-13_encoder.png" width="70%">
 
 # How to build
 

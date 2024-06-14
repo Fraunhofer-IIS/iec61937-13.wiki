@@ -5,8 +5,7 @@ The example program:
 - takes an IEC raw data file, containing the IEC61937-13 data bursts, as input and extracts the MPEG-H Audio frames.
 - stores the decoded MPEG-H Audio frames into a MP4 file (using the **[mmtisobmff][]** project).
 
-![img_iec61937-13_decoder.png](img_iec61937-13_decoder.png){width="70%"}
-
+<img src="img_iec61937-13_decoder.png" width="70%">
 
 # How to build
 
