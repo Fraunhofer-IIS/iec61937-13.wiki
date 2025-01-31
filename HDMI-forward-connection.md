@@ -79,7 +79,7 @@ Table 5 - Short Audio Descriptor for MPEG-H
     <td>32 kHz</td>
   </tr>
   <tr>
-    <td>2</td>
+    <td>3</td>
     <td colspan="5">Audio Coding Extension Type Code=0x0B</td>
     <td>F32=0</td>
     <td>BP</td>
