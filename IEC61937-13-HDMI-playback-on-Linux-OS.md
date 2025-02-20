@@ -51,7 +51,7 @@ If the connected HDMI sink device can produce audio output then the selected dev
 
 After we found the right audio output device, we can play an IEC61937-13 data burst file (e.g. generated with [IEC61937-13 encoder program](IEC61937-13-encoder-example)):
 ```sh
-$ aplay -D hdmi:CARD=NVidia,DEV=1,AES=06 -f S16_LE -c2 -r192000 out.raw
+$ aplay -D hdmi:CARD=NVidia,DEV=1,AES0=06 -f S16_LE -c2 -r192000 out.raw
 ```
 > Note the **AES=06** parameter. This parameter configures the ALSA output to run in bitstream mode.
 
