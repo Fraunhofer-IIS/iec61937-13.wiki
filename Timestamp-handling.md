@@ -1,5 +1,5 @@
 
-As mentioned in section ['MPEG-H 3D Audio Special Features'](Readers-guide-to-IEC-61937-13#mpeg-h-3d-audio-special-features) MPEG-H 3D Audio provides unique features that are not found in other audio coding schemes. One of these unique features is that an encoded audio data frame may not represent a constant number of PCM audio samples.
+As mentioned in section ['MPEG-H 3D Audio Special Features'](Readers-guide-to-IEC61937–13#mpeg-h-3d-audio-special-features) MPEG-H 3D Audio provides unique features that are not found in other audio coding schemes. One of these unique features is that an encoded audio data frame may not represent a constant number of PCM audio samples.
 
 ## Truncated MPEG-H 3D Audio data frames
 

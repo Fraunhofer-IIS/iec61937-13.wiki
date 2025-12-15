@@ -7,7 +7,7 @@ The iec61937-13 project is a C-based implementation of the [IEC 61937-13:2018 st
 
 The following pages illustrate the use of [IEC 61937-13 specification][iec61937-13] for the transport of an MPEG-H 3D Audio Stream between devices connected by an interface conforming to IEC 60958, in particular SPDIF, HDMI, and HDMI ARC. It explains the concepts used in IEC 61937-13 including delay calculation related to IEC 61937-13 and some aspects of using IEC 61397 for HDMI and HDMI ARC.
 
-- [Readers guide to IEC61937-13](Readers-guide-to-IEC-61937-13)
+- [Readers guide to IEC61937-13](Readers-guide-to-IEC61937–13)
 - [Timestamp handling](Timestamp-handling)
 - [Latency](Latency)
 - [HDMI forward connection](HDMI-forward-connection)
@@ -102,8 +102,8 @@ See [build instructions](Build-instructions).
 
 The **iec61937-13** provides following command-line-based examples programs:
 
-- [IEC61937-13 encoder](iec61937-13-encoder-example)
-- [IEC61937-13 decoder](iec61937-13-decoder-example)
+- [IEC61937-13 encoder](iec61937–13-encoder-example)
+- [IEC61937-13 decoder](iec61937–13-decoder-example)
 
 # Contributing
 Contributions maybe done through a pull request to the upstream repository.
@@ -119,11 +119,11 @@ Contributions maybe done through a pull request to the upstream repository.
 
 # License
 
-Please see the [LICENSE.txt][license] file for the terms of use that apply to the software in this repository.
+Please see the [LICENSE.txt][license] file for the terms of use that apply to the software in this repository.
 
 Fraunhofer supports the development of MPEG-H products and services by offering additional software, documentation, and technical advice. In addition, it operates the MPEG-H Trademark Program to ease interoperability testing of end-products. Please visit [www.mpegh.com][mpegh] for more information.
 
-For more information, please contact amm-info@iis.fraunhofer.de
+For more information, please contact amm-info@iis.fraunhofer.de
 
 
 [mpegh]: https://mpegh.com

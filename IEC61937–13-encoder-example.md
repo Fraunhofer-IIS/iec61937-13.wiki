@@ -56,8 +56,8 @@ Example above:
 - writes the encoded IEC data bursts to _out.raw_ file.
 
 You can verify the created IEC data bursts file:
-- using the [IEC61937-13 decoder](IEC61937-13-decoder-example)
-- using the [Linux OS HDMI playback instructions](IEC61937-13-HDMI-playback-on-Linux-OS)
+- using the [IEC61937-13 decoder](IEC61937–13-decoder-example)
+- using the [Linux OS HDMI playback instructions](IEC61937–13-HDMI-playback-on-Linux-OS)
  
 
 # Remarks

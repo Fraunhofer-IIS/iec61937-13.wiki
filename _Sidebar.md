@@ -26,12 +26,12 @@
 [iOS]: Build-instructions-for-iOS
 [Toolchains]: Toolchains
 [Example programs]: Example-programs
-[IEC61937-13 encoder]: IEC61937-13-encoder-example
-[IEC61937-13 decoder]: IEC61937-13-decoder-example
-[Understanding IEC61937-13]: Understanding-IEC61937-13
-[Readers guide to IEC61937-13]: Readers-guide-to-IEC-61937-13
+[IEC61937-13 encoder]: IEC61937–13-encoder-example
+[IEC61937-13 decoder]: IEC61937–13-decoder-example
+[Understanding IEC61937-13]: Understanding-IEC61937–13
+[Readers guide to IEC61937-13]: Readers-guide-to-IEC61937–13
 [Timestamp handling]: Timestamp-handling
 [Latency]: Latency
 [HDMI forward connection]: HDMI-forward-connection
 [HDMI (e)ARC and SPDIF]: HDMI-(e)ARC-and-SPDIF
-[IEC61937-13 HDMI playback on Linux]: IEC61937-13-HDMI-playback-on-Linux-OS
+[IEC61937-13 HDMI playback on Linux]: IEC61937–13-HDMI-playback-on-Linux-OS

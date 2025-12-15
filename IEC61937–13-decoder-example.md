@@ -36,9 +36,9 @@ If build process is successfully finished, the IEC61937-13 decoder command-line 
 
 # Testing
 
-To test IEC61937-13 decoding with the provided command-line program example or with your own implementation please use an IEC encoded file using the [IEC61937-13 encoder](IEC61937-13-encoder-example)
+To test IEC61937-13 decoding with the provided command-line program example or with your own implementation please use an IEC encoded file using the [IEC61937-13 encoder](IEC61937–13-encoder-example)
 
-Example to decode the output file from [IEC61937-13 encoder](IEC61937-13-encoder-example) example:
+Example to decode the output file from [IEC61937-13 encoder](IEC61937–13-encoder-example) example:
   ```
   $ build/bin/iec61937-13_decoder out.raw out.mp4 0
   ```
