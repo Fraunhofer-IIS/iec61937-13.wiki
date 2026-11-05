@@ -13,6 +13,8 @@ The following pages illustrate the use of [IEC 61937-13 specification][iec61937-
 - [HDMI forward connection](HDMI-forward-connection)
 - [HDMI (e)ARC and SPDIF](HDMI-(e)ARC-and-SPDIF)
 
+For an overview of the complete MPEG-H Audio receiver ecosystem, see the [MPEG-H Audio Wiki](https://github.com/Fraunhofer-IIS/mpeg-h-audio/wiki).
+
 # Supported architectures
 **iec61937-13** is built and tested using the following architectures and toolchains:
 
